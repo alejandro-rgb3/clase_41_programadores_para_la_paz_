@@ -1,0 +1,35 @@
+BITÁCORA DE DESPLIEGUE - CLASE 41
+
+Nombre: jorge alejandro bernal diaz 
+Fecha: 16/06/2026
+Entorno usado: GitHub Codespaces
+
+1. ¿Qué significa desplegar o levantar una aplicación?
+Respuesta: Poner la aplicación en ejecución en un entorno accesible (servidor/hosting).
+
+2. ¿Qué diferencia hay entre código escrito y aplicación ejecutándose?
+Respuesta: El código son archivos; la aplicación ejecutándose es el proceso activo que sirve funcionalidades.
+
+3. ¿Qué variable de entorno se usó para definir el puerto?
+Respuesta: port
+
+4. ¿Qué puerto se usó?
+Respuesta: El valor de PORT 3000
+
+5. ¿Qué rutas fueron verificadas?
+Respuesta: "/"  "/saludo"  "/estado"  "/api/info"  "/ruta-inexistente"
+
+6. ¿Qué respuesta entregó la ruta /estado?
+Respuesta: Un JSON indicando que la aplicación está "ok" o activa.
+
+7. ¿Qué ocurrió al consultar una ruta inexistente?
+Respuesta: Se devolvió ruta no encontrada
+
+8. ¿Por qué el archivo .env no debe subirse a GitHub?
+Respuesta: Porque `.env` puede contener secretos/credenciales que no deben exponerse públicamente.
+
+9. ¿Qué aprendí sobre disponibilidad de una aplicación?
+Respuesta: Que la disponibilidad depende de que el servicio y la infraestructura estén en ejecución y accesibles.
+
+10. ¿Qué debo revisar antes de decir que una aplicación funciona?
+Respuesta: Verificar rutas, respuestas de estado, logs sin errores y que el puerto esperado esté accesible.
